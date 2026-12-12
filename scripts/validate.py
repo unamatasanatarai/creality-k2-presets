@@ -2,7 +2,7 @@
 """Check UGH presets against the rules in AGENTS.md.
 
 Usage: python3 scripts/validate.py   (exit code 1 on any error)
-Legacy presets without the UGH- prefix are reported as warnings only.
+Tuning rules are enforced for -curved presets; other presets get warnings.
 """
 import json
 import pathlib
@@ -46,24 +46,31 @@ def check(kind, path):
         err("compatible_printers is missing 'Creality K2 Pro 0.4 nozzle'")
 
     if not name.startswith("UGH-"):
-        warnings.append(f"{rel}: legacy preset (no UGH- prefix, not validated further)")
+        err("name must start with UGH-")
         return
 
+    # Tuning standards in AGENTS.md apply to the -curved presets; other
+    # presets only get naming checks and warnings.
+    curved = name.endswith("-curved")
+    strict = err if curved else (lambda msg: warnings.append(f"{rel}: {msg}"))
     material = "PETG" if "PETG" in name else "PLA"
-    if d.get("inherits") != BASES[(kind, material)]:
+
+    if not d.get("inherits"):
+        strict("standalone preset (does not inherit from a K2 Pro system base)")
+    elif curved and d.get("inherits") != BASES[(kind, material)]:
         err(f"inherits {d.get('inherits')!r}, expected {BASES[(kind, material)]!r}")
 
     if kind == "process":
-        want_lh = "0.10" if material == "PETG" else "0.08"
         if f"-{d.get('layer_height')}-" not in f"-{name.split('-', 2)[2]}":
             err(f"layer_height {d.get('layer_height')} not reflected in name")
-        if d.get("layer_height") != want_lh:
+        want_lh = "0.10" if material == "PETG" else "0.08"
+        if curved and d.get("layer_height") != want_lh:
             warnings.append(f"{rel}: layer_height {d.get('layer_height')} differs from standard {want_lh}")
     else:
         if first(d.get("during_print_exhaust_fan_speed", "0")) != "0" and first(d.get("activate_air_filtration", "0")) != "1":
-            err("exhaust fan speed set but activate_air_filtration is off (fan never runs)")
+            strict("exhaust fan speed set but activate_air_filtration is off (fan never runs)")
         if first(d.get("enable_pressure_advance", "0")) != "1":
-            err("pressure advance is disabled")
+            strict("pressure advance is disabled")
 
 
 for kind in ("filament", "process"):

@@ -9,7 +9,7 @@
 		"1"
 	],
 	"activate_chamber_temp_control": [
-		"0"
+		"1"
 	],
 	"adaptive_pressure_advance": [
 		"0"
@@ -24,7 +24,7 @@
 		"0"
 	],
 	"additional_cooling_fan_speed": [
-		"0"
+		"80"
 	],
 	"additional_fan_full_speed_layer": [
 		"0"
@@ -33,28 +33,30 @@
 		"0"
 	],
 	"chamber_temperature": [
-		"0"
+		"30"
 	],
 	"close_additional_fan_first_x_layers": [
 		"1"
 	],
 	"close_fan_the_first_x_layers": [
-		"3"
+		"1"
 	],
 	"compatible_printers": [
-		"Creality K2 Pro 0.4 nozzle"
+		"Creality K2 Pro 0.4 nozzle",
+		"Creality K2 Pro 0.6 nozzle",
+		"Creality K2 Pro 0.8 nozzle"
 	],
 	"compatible_printers_condition": "",
 	"compatible_prints": [],
 	"compatible_prints_condition": "",
 	"complete_print_exhaust_fan_speed": [
-		"80"
+		"0"
 	],
 	"cool_plate_temp": [
-		"0"
+		"50"
 	],
 	"cool_plate_temp_initial_layer": [
-		"0"
+		"50"
 	],
 	"default_filament_colour": [
 		""
@@ -63,13 +65,13 @@
 		"0"
 	],
 	"during_print_exhaust_fan_speed": [
-		"60"
+		"0"
 	],
 	"enable_overhang_bridge_fan": [
 		"1"
 	],
 	"enable_pressure_advance": [
-		"0"
+		"1"
 	],
 	"eng_plate_temp": [
 		"50"
@@ -78,19 +80,19 @@
 		"55"
 	],
 	"fan_cooling_layer_time": [
-		"35"
+		"100"
 	],
 	"fan_max_speed": [
-		"90"
+		"100"
 	],
 	"fan_min_speed": [
-		"30"
+		"100"
 	],
 	"filament_adaptive_volumetric_speed": [
 		"0"
 	],
 	"filament_adhesiveness_category": [
-		"300"
+		"0"
 	],
 	"filament_change_extrusion_role_gcode": [
 		""
@@ -114,10 +116,10 @@
 		"4"
 	],
 	"filament_cost": [
-		"60"
+		"50"
 	],
 	"filament_density": [
-		"1.27"
+		"1.24"
 	],
 	"filament_deretraction_speed": [
 		"nil"
@@ -159,7 +161,7 @@
 		"Direct Drive Standard"
 	],
 	"filament_flow_ratio": [
-		"0.95"
+		"0.98"
 	],
 	"filament_flush_temp": [
 		"0"
@@ -170,7 +172,7 @@
 	"filament_flush_volumetric_speed": [
 		"0"
 	],
-	"filament_id": "OFYPdQJh",
+	"filament_id": "OFCZsqXg",
 	"filament_ironing_flow": [
 		"nil"
 	],
@@ -196,7 +198,7 @@
 		"nil"
 	],
 	"filament_max_volumetric_speed": [
-		"12"
+		"20"
 	],
 	"filament_minimal_purge_on_wipe_tower": [
 		"15"
@@ -251,7 +253,7 @@
 		"nil"
 	],
 	"filament_retract_before_wipe": [
-		"80%"
+		"90%"
 	],
 	"filament_retract_length_nc": [
 		"nil"
@@ -281,7 +283,7 @@
 		"nil"
 	],
 	"filament_retraction_length": [
-		"nil"
+		"1"
 	],
 	"filament_retraction_minimum_travel": [
 		"nil"
@@ -290,7 +292,7 @@
 		"nil"
 	],
 	"filament_settings_id": [
-		"PETG-UGH"
+		"UGH-HyperPLA-standard"
 	],
 	"filament_shrink": [
 		"100%"
@@ -329,7 +331,7 @@
 		"4"
 	],
 	"filament_type": [
-		"PETG"
+		"PLA"
 	],
 	"filament_unloading_speed": [
 		"90"
@@ -338,7 +340,7 @@
 		"100"
 	],
 	"filament_vendor": [
-		"Generic"
+		"Creality"
 	],
 	"filament_wipe": [
 		"nil"
@@ -360,10 +362,10 @@
 		"0"
 	],
 	"hot_plate_temp": [
-		"70"
+		"50"
 	],
 	"hot_plate_temp_initial_layer": [
-		"70"
+		"50"
 	],
 	"idle_temperature": [
 		"0"
@@ -381,30 +383,30 @@
 	"long_retractions_when_ec": [
 		"0"
 	],
-	"name": "PETG-UGH",
+	"name": "UGH-HyperPLA-standard",
 	"nozzle_temperature": [
-		"240"
+		"220"
 	],
 	"nozzle_temperature_initial_layer": [
-		"240"
+		"220"
 	],
 	"nozzle_temperature_range_high": [
 		"240"
 	],
 	"nozzle_temperature_range_low": [
-		"220"
+		"190"
 	],
 	"overhang_fan_speed": [
 		"100"
 	],
 	"overhang_fan_threshold": [
-		"25%"
+		"50%"
 	],
 	"pellet_flow_coefficient": [
 		"0.4157"
 	],
 	"pressure_advance": [
-		"0.07"
+		"0.03"
 	],
 	"reduce_fan_stop_start_freq": [
 		"1"
@@ -419,7 +421,7 @@
 		"1"
 	],
 	"slow_down_layer_time": [
-		"12"
+		"8"
 	],
 	"slow_down_min_speed": [
 		"20"
@@ -434,7 +436,7 @@
 		"-1"
 	],
 	"temperature_vitrification": [
-		"80"
+		"60"
 	],
 	"textured_cool_plate_temp": [
 		"40"
@@ -443,10 +445,10 @@
 		"40"
 	],
 	"textured_plate_temp": [
-		"70"
+		"60"
 	],
 	"textured_plate_temp_initial_layer": [
-		"70"
+		"55"
 	],
 	"version": "2.3.2.90",
 	"volumetric_speed_coefficients": [

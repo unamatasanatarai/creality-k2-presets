@@ -22,7 +22,7 @@
 	],
 	"bridge_angle": "0",
 	"bridge_density": "100%",
-	"bridge_flow": "1",
+	"bridge_flow": "0.9",
 	"bridge_line_width": "100%",
 	"bridge_no_support": "0",
 	"bridge_speed": [
@@ -45,7 +45,7 @@
 	"compatible_printers_condition": "",
 	"counterbore_hole_bridging": "none",
 	"default_acceleration": [
-		"9000"
+		"12000"
 	],
 	"default_jerk": [
 		"12"
@@ -62,13 +62,13 @@
 	"elefant_foot_compensation_layers": "1",
 	"elefant_foot_layers_density": "100%",
 	"enable_arc_fitting": "disabled",
-	"enable_extra_bridge_layer": "disabled",
+	"enable_extra_bridge_layer": "external_bridge_only",
 	"enable_mixed_color_sublayer": "0",
 	"enable_overhang_speed": [
 		"1"
 	],
-	"enable_prime_tower": "0",
-	"enable_support": "1",
+	"enable_prime_tower": "1",
+	"enable_support": "0",
 	"enable_tower_interface_cooldown_during_tower": "0",
 	"enable_tower_interface_features": "0",
 	"enable_wrapping_detection": "0",
@@ -135,16 +135,16 @@
 		"2000"
 	],
 	"initial_layer_infill_speed": [
-		"65"
+		"105"
 	],
 	"initial_layer_jerk": [
 		"8"
 	],
 	"initial_layer_line_width": "0.5",
 	"initial_layer_min_bead_width": "85%",
-	"initial_layer_print_height": "0.24",
+	"initial_layer_print_height": "0.2",
 	"initial_layer_speed": [
-		"45"
+		"60"
 	],
 	"initial_layer_travel_acceleration": [
 		"100%"
@@ -163,9 +163,9 @@
 	"inner_wall_jerk": [
 		"8"
 	],
-	"inner_wall_line_width": "0.48",
+	"inner_wall_line_width": "0.4",
 	"inner_wall_speed": [
-		"240"
+		"300"
 	],
 	"interface_shells": "0",
 	"interlocking_beam": "0",
@@ -178,15 +178,15 @@
 	"internal_bridge_density": "100%",
 	"internal_bridge_flow": "1",
 	"internal_bridge_speed": [
-		"150%"
+		"100%"
 	],
 	"internal_solid_filament_id": "0",
 	"internal_solid_infill_acceleration": [
 		"100%"
 	],
 	"internal_solid_infill_flow_ratio": "1",
-	"internal_solid_infill_line_width": "0.5",
-	"internal_solid_infill_pattern": "monotonic",
+	"internal_solid_infill_line_width": "0.8",
+	"internal_solid_infill_pattern": "concentric",
 	"internal_solid_infill_speed": [
 		"250"
 	],
@@ -207,7 +207,7 @@
 	"lightning_overhang_angle": "45",
 	"lightning_prune_angle": "45",
 	"lightning_straightening_angle": "45",
-	"line_width": "0.45",
+	"line_width": "0.42",
 	"make_overhang_printable": "0",
 	"make_overhang_printable_angle": "55",
 	"make_overhang_printable_hole_size": "0",
@@ -223,13 +223,13 @@
 	"minimum_sparse_infill_area": "15",
 	"mmu_segmented_region_interlocking_depth": "0",
 	"mmu_segmented_region_max_width": "0",
-	"name": "HyperPla-UGH",
+	"name": "UGH-PETG-0.16-standard",
 	"notes": "",
 	"only_one_wall_first_layer": "0",
 	"only_one_wall_top": "1",
 	"ooze_prevention": "0",
 	"outer_wall_acceleration": [
-		"3500"
+		"5000"
 	],
 	"outer_wall_filament_id": "0",
 	"outer_wall_flow_ratio": "1",
@@ -238,27 +238,24 @@
 	],
 	"outer_wall_line_width": "0.42",
 	"outer_wall_speed": [
-		"110"
+		"200"
 	],
 	"overhang_1_4_speed": [
 		"0"
 	],
 	"overhang_2_4_speed": [
-		"50"
+		"20"
 	],
 	"overhang_3_4_speed": [
-		"30"
+		"12"
 	],
 	"overhang_4_4_speed": [
-		"10"
+		"5"
 	],
 	"overhang_flow_ratio": "1",
 	"overhang_reverse": "0",
 	"overhang_reverse_internal_only": "0",
 	"overhang_reverse_threshold": "50%",
-	"plugins": [
-		"Support Fins;42520a1e-e6fd-47d6-956f-e18c2e108522;Support Fins"
-	],
 	"post_process": [],
 	"precise_outer_wall": "0",
 	"precise_z_height": "0",
@@ -281,7 +278,7 @@
 	"print_order": "default",
 	"print_plugin_config_overrides": "",
 	"print_sequence": "by layer",
-	"print_settings_id": "HyperPla-UGH",
+	"print_settings_id": "UGH-PETG-0.16-standard",
 	"process_change_extrusion_role_gcode": "",
 	"raft_contact_distance": "0.1",
 	"raft_expansion": "1.5",
@@ -291,7 +288,7 @@
 	"reduce_crossing_wall": "0",
 	"reduce_infill_retraction": "1",
 	"relative_bridge_angle": "0",
-	"resolution": "0.012",
+	"resolution": "0.003",
 	"role_based_wipe_speed": "1",
 	"scarf_angle_threshold": "155",
 	"scarf_joint_flow_ratio": "1",
@@ -321,14 +318,12 @@
 	"skirt_speed": "50",
 	"skirt_start_angle": "-135",
 	"skirt_type": "combined",
-	"slice_closing_radius": "0.049",
+	"slice_closing_radius": "0.01",
 	"slicing_mode": "regular",
-	"slicing_pipeline_plugin": [
-		"Support Fins"
-	],
+	"slicing_pipeline_plugin": [],
 	"slow_down_layers": "0",
 	"slowdown_for_curled_perimeters": [
-		"0"
+		"1"
 	],
 	"small_area_infill_flow_compensation": "0",
 	"small_area_infill_flow_compensation_model": [
@@ -360,10 +355,10 @@
 	"sparse_infill_acceleration": [
 		"100%"
 	],
-	"sparse_infill_density": "25%",
+	"sparse_infill_density": "15%",
 	"sparse_infill_filament_id": "0",
 	"sparse_infill_flow_ratio": "1",
-	"sparse_infill_line_width": "0.5",
+	"sparse_infill_line_width": "0.45",
 	"sparse_infill_pattern": "cubic",
 	"sparse_infill_rotate_template": "",
 	"sparse_infill_smooth_factor": "0%",
@@ -441,10 +436,10 @@
 	"top_surface_jerk": [
 		"8"
 	],
-	"top_surface_line_width": "0.4",
+	"top_surface_line_width": "0.42",
 	"top_surface_pattern": "monotonicline",
 	"top_surface_speed": [
-		"100"
+		"200"
 	],
 	"travel_acceleration": [
 		"12000"
@@ -475,7 +470,7 @@
 	"version": "2.3.2.90",
 	"wall_direction": "ccw",
 	"wall_distribution_count": "1",
-	"wall_generator": "arachne",
+	"wall_generator": "classic",
 	"wall_loops": "3",
 	"wall_maximum_deviation": "0.025",
 	"wall_maximum_resolution": "0.5",
