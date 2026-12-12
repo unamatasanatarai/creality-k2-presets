@@ -6,6 +6,8 @@ Custom Orca Slicer (2.3.x+) filament and process presets for the Creality K2 Pro
 | --- | --- | --- |
 | `UGH-HyperPLA-0.08-curved` + `UGH-HyperPLA-curved` | process + filament | Spheres, domes, arches in Hyper PLA |
 | `UGH-PETG-0.10-curved` + `UGH-PETG-curved` | process + filament | Same geometry in PETG |
+| `UGH-HyperPLA-0.12-balanced` + `UGH-HyperPLA-balanced` | process + filament | Curved shapes in Hyper PLA at about half the time of curved |
+| `UGH-PETG-0.12-balanced` + `UGH-PETG-balanced` | process + filament | Curved shapes in PETG at about half the time of curved |
 | `UGH-HyperPLA-0.16-standard` + `UGH-HyperPLA-standard` | process + filament | General-purpose 0.16 mm Hyper PLA |
 | `UGH-PETG-0.16-standard` + `UGH-PETG-standard` | process + filament | General-purpose 0.16 mm PETG |
 
