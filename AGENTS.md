@@ -31,7 +31,8 @@
 - **Speed & Cooling:**
   - Conservative outer wall speeds (`45–55` mm/s) and accelerations (`1800–2000` mm/s²), with progressive overhang slowdown (`40/25/15/10` mm/s for PLA; `30/20/12/8` mm/s for PETG).
   - Enable `pressure_advance` (`0.03` PLA, `0.07` PETG) and `slowdown_for_curled_perimeters`.
-  - Keep chamber exhaust active (`40–50%`) and auxiliary side fan low (`0–30%`) to prevent heat soak and directional overhang warping.
+  - Keep chamber exhaust active (`40–50%`, with `activate_air_filtration`: `"1"` — otherwise Orca never sends the exhaust fan command) and auxiliary side fan low (`0–30%`) to prevent heat soak and directional overhang warping.
 
 ## Deliverable Format
+- Run `scripts/validate.py` before delivering; `scripts/bundle.sh` builds the zip.
 - When generating or updating presets, output complete, ready-to-import JSON files organized into `filament/` and `process/` folders inside a `.zip` archive—never partial diffs.
