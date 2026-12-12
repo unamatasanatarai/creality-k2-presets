@@ -17,12 +17,7 @@ The tuning rationale and naming rules are in [AGENTS.md](AGENTS.md).
 
 ## Install
 
-1. Build the bundle by running `scripts/bundle.sh` (this validates the presets and writes `dist/ugh-k2-pro-presets.zip`), or take the JSON files directly.
-2. In Orca Slicer, go to **File → Import → Import Configs…** and select the zip or the JSON files.
-3. Select the **Creality K2 Pro 0.4 nozzle** printer, then pick a matching process and filament pair.
+1. In Orca Slicer, go to **File → Import → Import Configs…** and select the JSON files you want from `filament/` and `process/` (multi-select works).
+2. Select the **Creality K2 Pro 0.4 nozzle** printer, then pick a matching process and filament pair.
 
 The `UGH-` presets inherit from the official K2 Pro system presets, so the Creality printer profile must be installed in Orca first.
-
-## Development
-
-Run `python3 scripts/validate.py` after editing any preset. It checks names, IDs, inheritance and printer compatibility, plus a few settings that fail silently, such as an exhaust fan speed with air filtration disabled.

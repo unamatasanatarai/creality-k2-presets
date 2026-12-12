@@ -34,5 +34,4 @@
   - Keep chamber exhaust active (`40–50%`, with `activate_air_filtration`: `"1"` — otherwise Orca never sends the exhaust fan command) and auxiliary side fan low (`0–30%`) to prevent heat soak and directional overhang warping.
 
 ## Deliverable Format
-- Run `scripts/validate.py` before delivering; `scripts/bundle.sh` builds the zip.
-- When generating or updating presets, output complete, ready-to-import JSON files organized into `filament/` and `process/` folders inside a `.zip` archive—never partial diffs.
+- When generating or updating presets, write complete, ready-to-import JSON files into `filament/` and `process/`—never partial diffs. No zip; the user imports the JSONs directly.
