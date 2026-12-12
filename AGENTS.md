@@ -35,3 +35,10 @@
 
 ## Deliverable Format
 - When generating or updating presets, write complete, ready-to-import JSON files into `filament/` and `process/`—never partial diffs. No zip; the user imports the JSONs directly.
+- Before delivering, verify every changed preset:
+  - Valid JSON, complete file (not a diff).
+  - `name` == filename (without `.json`) == `print_settings_id` / `filament_settings_id`.
+  - Name starts with `UGH-`, has no `@` printer suffix; process names contain the real `layer_height`.
+  - `compatible_printers` includes `Creality K2 Pro 0.4 nozzle`.
+  - If `during_print_exhaust_fan_speed` > 0, `activate_air_filtration` is `"1"`.
+  - Retraction/wipe/z-hop set to `nil` inherit from the printer profile (`Creality K2 Pro 0.4 nozzle - Copy.json`) — check its values before overriding.
